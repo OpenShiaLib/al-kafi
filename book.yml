@@ -1,0 +1,23 @@
+slug: al-kafi
+source_id: 2153
+source_key: "2153-ar-osool-kafi"
+title:
+  original: "الكافي"
+  en: "Al-Kafi"
+author:
+  original: "محمد بن یعقوب شیخ كلینی"
+language: "ar"
+volume_count: 9
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
+issues:
+  - file: "2153-ar-osool-kafi-j9.epub"
+    problem: "bad-zip"
