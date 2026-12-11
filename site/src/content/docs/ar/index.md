@@ -6,11 +6,8 @@ hero:
   title: "أصول الكافي المجلد 1"
   tagline: "1411 فصلاً · 4484 صفحة طباعية · 23282 حاشية"
   actions:
-    - text: تنزيل EPUB
-      link: https://github.com/OpenShiaLib/al-kafi/releases/latest/download/al-kafi-ar.epub
-      icon: download
-    - text: تنزيل PDF
-      link: https://github.com/OpenShiaLib/al-kafi/releases/latest/download/al-kafi-ar.pdf
+    - text: تنزيل المجلدات (ZIP)
+      link: https://github.com/OpenShiaLib/al-kafi/releases/latest/download/al-kafi-ar-volumes.zip
       icon: download
 ---
 
