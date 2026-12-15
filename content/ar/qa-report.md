@@ -5,16 +5,16 @@
 | metric | value |
 |---|---|
 | chapters | 1676 |
-| blocks | 57563 |
+| blocks | 57483 |
 | source → extracted chars | 9,231,726 → 9,234,635 (0.0% lost) |
 | print page markers | 4484 |
-| footnote refs / bodies | 23395 / 23265 |
+| footnote refs / bodies | 23321 / 23028 |
 
 ## Blocking (0)
 
 - none
 
-## Warnings (23)
+## Warnings (21)
 
 - duplicate chapter title x7: إشارة:
 - duplicate chapter title x2: 99 - باب
@@ -33,12 +33,10 @@
 - duplicate chapter title x2: كتاب المعيشة
 - duplicate chapter title x3: باب نوادر
 - duplicate chapter title x2: باب الحمام
-- 292 paragraph(s) shorter than 12 chars — check for fragments
-- 93 chapter(s) with <=2 blocks
-- 8 chapter title(s) repeated as the chapter's first paragraph
+- 290 paragraph(s) shorter than 12 chars — check for fragments
+- 94 chapter(s) with <=2 blocks
 - back-matter chapter(s), decide keep/mark: تعريف مرکز; تعريف مرکز; تعريف مرکز
-- 267 footnote reference(s) with no body (first: ch-005: ['11', '12', '13', '14'])
-- 146 orphan footnote body(ies) (first: ch-005: ['2', '3', '4', '5'])
+- 266 footnote reference(s) with no body (first: ch-005: ['11', '12', '13', '14'])
 
 ---
 Publish only when **Blocking = 0** (`tools/pipeline.py publish`).
